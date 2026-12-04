@@ -30,13 +30,3 @@ Only what you ask Claude to send to Emboss is sent. Once connected, Claude can s
 ## Support
 
 Questions or issues: [edwin@getemboss.ai](mailto:edwin@getemboss.ai)
-
-## Development
-
-The repo checks run on every push in `.github/workflows/validate.yml` (manifests, the file
-types the Claude directory accepts, skills). To validate the plugin locally:
-
-```
-claude plugin validate . --strict
-claude plugin validate .claude-plugin/plugin.json --strict
-```
